@@ -23,7 +23,7 @@
     <td>OOP em Dart</td>
     <td>Rodrigo</td>
     <td>11/12/2018</td>
-    <td>A fazer</td>
+    <td>Em andamento</td>
   </tr>
   <tr>
     <td>Preparar o ambiente de desenvolvimento</td>
